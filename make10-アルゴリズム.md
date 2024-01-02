@@ -21,6 +21,7 @@
 - 入力が 4 桁の場合は `(4C2 * 8) * (3C2 * 8) * (2C2 * 8) = 9216`
 - 一般解は ![image](https://github.com/Ran350/misezan/assets/56746857/6cbd7a18-0923-45af-b588-87f4f433aafa)
 <!-- 
+https://quicklatex.com/
 \prod^{2}_{k=2} (kC2 * 8)
 -->
 
